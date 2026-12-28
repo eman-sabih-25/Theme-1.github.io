@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>WebDev Project</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        
+        <h2 class="heading">Theme Switcher</h2>
+        <div class="anchor">
+            <a href="#">Home</a>
+            <a href="#">Projects</a>
+            <a href="#">Docs</a>
+            <a href="#">About</a>
+            <button class="buton">Get Started</button>
+        </div>
+    </nav>
+
+
+
+    <br>
+
+    <div class="main">
+        <!-- LEFT -->
+        <div class="left" id="leftCard">
+            <h1 id="myPara">Web Development</h1>
+            <p id="myText">Web Development is the art of creating websites and web apps using HTML, CSS and JavaScript. HTML gives structure, CSS gives style, and JavaScript makes it interactive.</p>
+            <div class="tags"><span>HTML <br> Structure </span>
+                <span>CSS <br> Style </span>
+                <span>JavaScript <br> Interactive</span></div>
+            <img id="myImage" src="images/01.png" alt="Laptop Code">
+            <div class="caption">Sample device — preview</div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="right">
+            <h2>Control Panel</h2>
+            <p class="sub">UI Controls — Student Project</p>
+            <button onclick="darkMode()"> &nbsp; Dark Mode</button>
+            <button onclick="lightMode()"> &nbsp; Light Mode</button>
+            <button onclick="bigFont()">Aa+ &nbsp; Increase Font Size</button>
+            <button onclick="toggleImage()"> &nbsp; Hide / Show Image</button>
+            <button onclick="resetAll()">↻ &nbsp; Reset to Original</button>
+            <p class="note">Changes apply instantly to the page • No reload needed</p>
+        </div>
+    </div>
+
+    <p class="footer">Theme Switcher • Built with HTML • CSS • JavaScript • VS Code • 2026</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
